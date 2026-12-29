@@ -1,0 +1,2044 @@
+{
+  "version": 1,
+  "name": "三室两厅住宅方案",
+  "boundary": {
+    "w": 1340,
+    "h": 780,
+    "extension": {
+      "x": 280,
+      "w": 400,
+      "h": 135
+    }
+  },
+  "features": [
+    {
+      "id": "f0",
+      "type": "main",
+      "x": 345,
+      "y": 0,
+      "w": 100,
+      "h": 0
+    },
+    {
+      "id": "f1",
+      "type": "window",
+      "x": 66,
+      "y": 0,
+      "w": 178,
+      "h": 0
+    },
+    {
+      "id": "f2",
+      "type": "window",
+      "x": 525,
+      "y": 0,
+      "w": 106,
+      "h": 0
+    },
+    {
+      "id": "f3",
+      "type": "window",
+      "x": 738,
+      "y": 0,
+      "w": 205,
+      "h": 0
+    },
+    {
+      "id": "f4",
+      "type": "window",
+      "x": 1075,
+      "y": 0,
+      "w": 205,
+      "h": 0
+    },
+    {
+      "id": "f5",
+      "type": "window",
+      "x": 0,
+      "y": 390,
+      "w": 0,
+      "h": 205
+    },
+    {
+      "id": "f6",
+      "type": "window",
+      "x": 1340,
+      "y": 350,
+      "w": 0,
+      "h": 75
+    },
+    {
+      "id": "f7",
+      "type": "window",
+      "x": 1340,
+      "y": 555,
+      "w": 0,
+      "h": 130
+    },
+    {
+      "id": "f8",
+      "type": "window",
+      "x": 50,
+      "y": 780,
+      "w": 185,
+      "h": 0
+    },
+    {
+      "id": "f9",
+      "type": "window",
+      "x": 716,
+      "y": 780,
+      "w": 100,
+      "h": 0
+    },
+    {
+      "id": "f10",
+      "type": "window",
+      "x": 952,
+      "y": 780,
+      "w": 270,
+      "h": 0
+    },
+    {
+      "id": "f11",
+      "type": "column",
+      "x": 282,
+      "y": 282,
+      "w": 33,
+      "h": 33
+    },
+    {
+      "id": "f12",
+      "type": "column",
+      "x": 663,
+      "y": 428,
+      "w": 34,
+      "h": 34
+    },
+    {
+      "id": "f13",
+      "type": "shaft",
+      "x": 636,
+      "y": 246,
+      "w": 42,
+      "h": 52
+    },
+    {
+      "id": "south",
+      "type": "window",
+      "x": 295,
+      "y": 915,
+      "w": 370,
+      "h": 0
+    }
+  ],
+  "weights": {
+    "light": 20,
+    "access": 20,
+    "privacy": 20,
+    "efficiency": 15,
+    "furniture": 15,
+    "pipes": 10
+  },
+  "requirements": {
+    "master": {
+      "count": 1,
+      "min": 13,
+      "target": 16,
+      "max": 23,
+      "privacy": 3,
+      "exterior": true,
+      "daylight": true,
+      "plumbing": false,
+      "passage": false
+    },
+    "bed": {
+      "count": 2,
+      "min": 9,
+      "target": 11,
+      "max": 16,
+      "privacy": 3,
+      "exterior": true,
+      "daylight": true,
+      "plumbing": false,
+      "passage": false
+    },
+    "living": {
+      "count": 1,
+      "min": 16,
+      "target": 20,
+      "max": 32,
+      "privacy": 1,
+      "exterior": true,
+      "daylight": true,
+      "plumbing": false,
+      "passage": true
+    },
+    "dining": {
+      "count": 1,
+      "min": 8,
+      "target": 12,
+      "max": 18,
+      "privacy": 1,
+      "exterior": false,
+      "daylight": true,
+      "plumbing": false,
+      "passage": true
+    },
+    "kitchen": {
+      "count": 1,
+      "min": 5,
+      "target": 9,
+      "max": 13,
+      "privacy": 2,
+      "exterior": true,
+      "daylight": true,
+      "plumbing": true,
+      "passage": false
+    },
+    "ensuite": {
+      "count": 1,
+      "min": 3,
+      "target": 5,
+      "max": 8,
+      "privacy": 3,
+      "exterior": false,
+      "daylight": false,
+      "plumbing": true,
+      "passage": false
+    },
+    "bath": {
+      "count": 1,
+      "min": 3,
+      "target": 5,
+      "max": 8,
+      "privacy": 2,
+      "exterior": false,
+      "daylight": false,
+      "plumbing": true,
+      "passage": false
+    },
+    "foyer": {
+      "count": 1,
+      "min": 2,
+      "target": 5,
+      "max": 8,
+      "privacy": 1,
+      "exterior": false,
+      "daylight": false,
+      "plumbing": false,
+      "passage": true
+    },
+    "balcony": {
+      "count": 1,
+      "min": 3,
+      "target": 6,
+      "max": 10,
+      "privacy": 1,
+      "exterior": true,
+      "daylight": true,
+      "plumbing": false,
+      "passage": false
+    },
+    "laundry": {
+      "count": 0,
+      "min": 2,
+      "target": 4,
+      "max": 7,
+      "privacy": 2,
+      "exterior": false,
+      "daylight": false,
+      "plumbing": true,
+      "passage": false
+    },
+    "store": {
+      "count": 0,
+      "min": 1,
+      "target": 3,
+      "max": 6,
+      "privacy": 2,
+      "exterior": false,
+      "daylight": false,
+      "plumbing": false,
+      "passage": false
+    },
+    "study": {
+      "count": 0,
+      "min": 5,
+      "target": 8,
+      "max": 14,
+      "privacy": 2,
+      "exterior": true,
+      "daylight": true,
+      "plumbing": false,
+      "passage": false
+    }
+  },
+  "variants": [
+    {
+      "id": "A",
+      "rooms": [
+        {
+          "id": "kitchen-1",
+          "type": "kitchen",
+          "name": "厨房",
+          "angle": 0,
+          "x": 0,
+          "y": 0,
+          "w": 300,
+          "h": 295
+        },
+        {
+          "id": "foyer-1",
+          "type": "foyer",
+          "name": "玄关",
+          "angle": 0,
+          "x": 300,
+          "y": 0,
+          "w": 190,
+          "h": 295
+        },
+        {
+          "id": "bath-1",
+          "type": "bath",
+          "name": "公卫",
+          "angle": 0,
+          "x": 490,
+          "y": 0,
+          "w": 190,
+          "h": 295
+        },
+        {
+          "id": "bed-1",
+          "type": "bed",
+          "name": "次卧 1",
+          "angle": 0,
+          "x": 680,
+          "y": 0,
+          "w": 330,
+          "h": 330
+        },
+        {
+          "id": "bed-2",
+          "type": "bed",
+          "name": "次卧 2",
+          "angle": 0,
+          "x": 1010,
+          "y": 0,
+          "w": 330,
+          "h": 330
+        },
+        {
+          "id": "dining-1",
+          "type": "dining",
+          "name": "餐厅",
+          "angle": 0,
+          "x": 0,
+          "y": 295,
+          "w": 280,
+          "h": 485
+        },
+        {
+          "id": "living-1",
+          "type": "living",
+          "name": "客厅",
+          "angle": 0,
+          "x": 280,
+          "y": 295,
+          "w": 400,
+          "h": 485
+        },
+        {
+          "id": "hall-1",
+          "type": "hall",
+          "name": "过道",
+          "angle": 0,
+          "x": 680,
+          "y": 330,
+          "w": 660,
+          "h": 115
+        },
+        {
+          "id": "ensuite-1",
+          "type": "ensuite",
+          "name": "主卫",
+          "angle": 0,
+          "x": 680,
+          "y": 445,
+          "w": 175,
+          "h": 335
+        },
+        {
+          "id": "master-1",
+          "type": "master",
+          "name": "主卧",
+          "angle": 0,
+          "x": 855,
+          "y": 445,
+          "w": 485,
+          "h": 335
+        },
+        {
+          "type": "balcony",
+          "id": "balcony-1",
+          "name": "阳台",
+          "angle": 0,
+          "x": 280,
+          "y": 780,
+          "w": 400,
+          "h": 135
+        }
+      ],
+      "screen": false,
+      "revision": 0
+    },
+    {
+      "id": "B",
+      "rooms": [
+        {
+          "id": "bed-1",
+          "type": "bed",
+          "name": "次卧 1",
+          "angle": 0,
+          "x": 0,
+          "y": 0,
+          "w": 300,
+          "h": 335
+        },
+        {
+          "id": "foyer-1",
+          "type": "foyer",
+          "name": "玄关",
+          "angle": 0,
+          "x": 300,
+          "y": 0,
+          "w": 190,
+          "h": 335
+        },
+        {
+          "id": "kitchen-1",
+          "type": "kitchen",
+          "name": "厨房",
+          "angle": 0,
+          "x": 490,
+          "y": 0,
+          "w": 225,
+          "h": 335
+        },
+        {
+          "id": "bath-1",
+          "type": "bath",
+          "name": "公卫",
+          "angle": 0,
+          "x": 715,
+          "y": 0,
+          "w": 265,
+          "h": 340
+        },
+        {
+          "id": "bed-2",
+          "type": "bed",
+          "name": "次卧 2",
+          "angle": 0,
+          "x": 980,
+          "y": 0,
+          "w": 360,
+          "h": 340
+        },
+        {
+          "id": "dining-1",
+          "type": "dining",
+          "name": "餐厅",
+          "angle": 0,
+          "x": 0,
+          "y": 335,
+          "w": 330,
+          "h": 445
+        },
+        {
+          "id": "living-1",
+          "type": "living",
+          "name": "客厅",
+          "angle": 0,
+          "x": 330,
+          "y": 335,
+          "w": 385,
+          "h": 445
+        },
+        {
+          "id": "hall-1",
+          "type": "hall",
+          "name": "过道",
+          "angle": 0,
+          "x": 715,
+          "y": 340,
+          "w": 625,
+          "h": 140
+        },
+        {
+          "id": "master-1",
+          "type": "master",
+          "name": "主卧",
+          "angle": 0,
+          "x": 715,
+          "y": 480,
+          "w": 450,
+          "h": 300
+        },
+        {
+          "id": "ensuite-1",
+          "type": "ensuite",
+          "name": "主卫",
+          "angle": 0,
+          "x": 1165,
+          "y": 480,
+          "w": 175,
+          "h": 300
+        },
+        {
+          "type": "balcony",
+          "id": "balcony-1",
+          "name": "阳台",
+          "angle": 0,
+          "x": 280,
+          "y": 780,
+          "w": 400,
+          "h": 135
+        }
+      ],
+      "screen": true,
+      "revision": 0
+    },
+    {
+      "id": "C",
+      "rooms": [
+        {
+          "id": "bed-1",
+          "type": "bed",
+          "name": "次卧 1",
+          "angle": 0,
+          "x": 0,
+          "y": 0,
+          "w": 300,
+          "h": 320
+        },
+        {
+          "id": "foyer-1",
+          "type": "foyer",
+          "name": "玄关",
+          "angle": 0,
+          "x": 300,
+          "y": 0,
+          "w": 190,
+          "h": 320
+        },
+        {
+          "id": "bath-1",
+          "type": "bath",
+          "name": "公卫",
+          "angle": 0,
+          "x": 490,
+          "y": 0,
+          "w": 185,
+          "h": 320
+        },
+        {
+          "id": "kitchen-1",
+          "type": "kitchen",
+          "name": "厨房",
+          "angle": 0,
+          "x": 675,
+          "y": 0,
+          "w": 296,
+          "h": 340
+        },
+        {
+          "id": "bed-2",
+          "type": "bed",
+          "name": "次卧 2",
+          "angle": 0,
+          "x": 971,
+          "y": 0,
+          "w": 369,
+          "h": 340
+        },
+        {
+          "id": "living-1",
+          "type": "living",
+          "name": "客厅",
+          "angle": 0,
+          "x": 0,
+          "y": 320,
+          "w": 365,
+          "h": 460
+        },
+        {
+          "id": "dining-1",
+          "type": "dining",
+          "name": "餐厅",
+          "angle": 0,
+          "x": 365,
+          "y": 320,
+          "w": 310,
+          "h": 460
+        },
+        {
+          "id": "hall-1",
+          "type": "hall",
+          "name": "过道",
+          "angle": 0,
+          "x": 675,
+          "y": 340,
+          "w": 665,
+          "h": 115
+        },
+        {
+          "id": "ensuite-1",
+          "type": "ensuite",
+          "name": "主卫",
+          "angle": 0,
+          "x": 675,
+          "y": 455,
+          "w": 175,
+          "h": 325
+        },
+        {
+          "id": "master-1",
+          "type": "master",
+          "name": "主卧",
+          "angle": 0,
+          "x": 850,
+          "y": 455,
+          "w": 490,
+          "h": 325
+        },
+        {
+          "type": "balcony",
+          "id": "balcony-1",
+          "name": "阳台",
+          "angle": 0,
+          "x": 280,
+          "y": 780,
+          "w": 400,
+          "h": 135
+        }
+      ],
+      "screen": false,
+      "revision": 0
+    }
+  ],
+  "active": "A",
+  "seed": 0,
+  "constraints": [],
+  "unit": "cm",
+  "orientation": "N",
+  "drawings": {
+    "A": {
+      "areaSummary": {
+        "basis": "gross",
+        "totalM2": 109.92,
+        "unallocatedM2": 0,
+        "issue": ""
+      },
+      "rooms": [
+        {
+          "id": "kitchen-1",
+          "name": "厨房",
+          "area": 8.85,
+          "areaPercent": 8.1,
+          "polygon": [
+            [
+              0,
+              0
+            ],
+            [
+              300,
+              0
+            ],
+            [
+              300,
+              295
+            ],
+            [
+              0,
+              295
+            ]
+          ],
+          "furniture": {
+            "symbol": "kitchen",
+            "rotation": 0
+          },
+          "score": 90
+        },
+        {
+          "id": "foyer-1",
+          "name": "玄关",
+          "area": 5.61,
+          "areaPercent": 5.1,
+          "polygon": [
+            [
+              300,
+              0
+            ],
+            [
+              490,
+              0
+            ],
+            [
+              490,
+              295
+            ],
+            [
+              300,
+              295
+            ]
+          ],
+          "furniture": {
+            "symbol": "foyer",
+            "rotation": 0
+          },
+          "score": 87
+        },
+        {
+          "id": "bath-1",
+          "name": "公卫",
+          "area": 5.61,
+          "areaPercent": 5.1,
+          "polygon": [
+            [
+              490,
+              0
+            ],
+            [
+              680,
+              0
+            ],
+            [
+              680,
+              295
+            ],
+            [
+              490,
+              295
+            ]
+          ],
+          "furniture": {
+            "symbol": "bath",
+            "rotation": 0
+          },
+          "score": 93
+        },
+        {
+          "id": "bed-1",
+          "name": "次卧 1",
+          "area": 10.89,
+          "areaPercent": 9.9,
+          "polygon": [
+            [
+              680,
+              0
+            ],
+            [
+              1010,
+              0
+            ],
+            [
+              1010,
+              330
+            ],
+            [
+              680,
+              330
+            ]
+          ],
+          "furniture": {
+            "symbol": "bed",
+            "rotation": 0
+          },
+          "score": 91
+        },
+        {
+          "id": "bed-2",
+          "name": "次卧 2",
+          "area": 10.89,
+          "areaPercent": 9.9,
+          "polygon": [
+            [
+              1010,
+              0
+            ],
+            [
+              1340,
+              0
+            ],
+            [
+              1340,
+              330
+            ],
+            [
+              1010,
+              330
+            ]
+          ],
+          "furniture": {
+            "symbol": "bed",
+            "rotation": 0
+          },
+          "score": 91
+        },
+        {
+          "id": "dining-1",
+          "name": "餐厅",
+          "area": 13.58,
+          "areaPercent": 12.4,
+          "polygon": [
+            [
+              0,
+              295
+            ],
+            [
+              280,
+              295
+            ],
+            [
+              280,
+              780
+            ],
+            [
+              0,
+              780
+            ]
+          ],
+          "furniture": {
+            "symbol": "dining",
+            "rotation": 0
+          },
+          "score": 93
+        },
+        {
+          "id": "living-1",
+          "name": "客厅",
+          "area": 19.4,
+          "areaPercent": 17.6,
+          "polygon": [
+            [
+              280,
+              295
+            ],
+            [
+              680,
+              295
+            ],
+            [
+              680,
+              780
+            ],
+            [
+              280,
+              780
+            ]
+          ],
+          "furniture": {
+            "symbol": "living",
+            "rotation": 0
+          },
+          "score": 91
+        },
+        {
+          "id": "hall-1",
+          "name": "过道",
+          "area": 7.59,
+          "areaPercent": 6.9,
+          "polygon": [
+            [
+              680,
+              330
+            ],
+            [
+              1340,
+              330
+            ],
+            [
+              1340,
+              445
+            ],
+            [
+              680,
+              445
+            ]
+          ],
+          "furniture": {
+            "symbol": "hall",
+            "rotation": 0
+          },
+          "score": 81
+        },
+        {
+          "id": "ensuite-1",
+          "name": "主卫",
+          "area": 5.86,
+          "areaPercent": 5.3,
+          "polygon": [
+            [
+              680,
+              445
+            ],
+            [
+              855,
+              445
+            ],
+            [
+              855,
+              780
+            ],
+            [
+              680,
+              780
+            ]
+          ],
+          "furniture": {
+            "symbol": "ensuite",
+            "rotation": 0
+          },
+          "score": 91
+        },
+        {
+          "id": "master-1",
+          "name": "主卧",
+          "area": 16.25,
+          "areaPercent": 14.8,
+          "polygon": [
+            [
+              855,
+              445
+            ],
+            [
+              1340,
+              445
+            ],
+            [
+              1340,
+              780
+            ],
+            [
+              855,
+              780
+            ]
+          ],
+          "furniture": {
+            "symbol": "master",
+            "rotation": 0
+          },
+          "score": 96
+        },
+        {
+          "id": "balcony-1",
+          "name": "阳台",
+          "area": 5.4,
+          "areaPercent": 4.9,
+          "polygon": [
+            [
+              280,
+              780
+            ],
+            [
+              680,
+              780
+            ],
+            [
+              680,
+              915
+            ],
+            [
+              280,
+              915
+            ]
+          ],
+          "furniture": {
+            "symbol": "balcony",
+            "rotation": 0
+          },
+          "score": 90
+        }
+      ],
+      "doors": [
+        {
+          "horizontal": true,
+          "at": 295,
+          "from": 53.2,
+          "to": 226.8,
+          "sign": -1,
+          "style": "slide",
+          "rooms": [
+            "kitchen-1",
+            "dining-1"
+          ]
+        },
+        {
+          "horizontal": true,
+          "at": 295,
+          "from": 508,
+          "to": 593,
+          "sign": -1,
+          "style": "door",
+          "rooms": [
+            "bath-1",
+            "living-1"
+          ]
+        },
+        {
+          "horizontal": true,
+          "at": 330,
+          "from": 698,
+          "to": 783,
+          "sign": -1,
+          "style": "door",
+          "rooms": [
+            "bed-1",
+            "hall-1"
+          ]
+        },
+        {
+          "horizontal": true,
+          "at": 330,
+          "from": 1028,
+          "to": 1113,
+          "sign": -1,
+          "style": "door",
+          "rooms": [
+            "bed-2",
+            "hall-1"
+          ]
+        },
+        {
+          "horizontal": false,
+          "at": 855,
+          "from": 463,
+          "to": 548,
+          "sign": -1,
+          "style": "door",
+          "rooms": [
+            "ensuite-1",
+            "master-1"
+          ]
+        },
+        {
+          "horizontal": true,
+          "at": 445,
+          "from": 873,
+          "to": 958,
+          "sign": 1,
+          "style": "door",
+          "rooms": [
+            "master-1",
+            "hall-1"
+          ]
+        },
+        {
+          "horizontal": true,
+          "at": 780,
+          "from": 308,
+          "to": 652,
+          "sign": 1,
+          "style": "slide",
+          "rooms": [
+            "balcony-1",
+            "living-1"
+          ]
+        }
+      ],
+      "summary": {
+        "score": 90,
+        "dimensions": {
+          "light": 94,
+          "access": 92,
+          "privacy": 79,
+          "efficiency": 94,
+          "furniture": 94,
+          "ventilation": 87,
+          "pipes": 85
+        },
+        "checks": [
+          {
+            "title": "外框边界",
+            "errors": []
+          },
+          {
+            "title": "空间重叠",
+            "errors": []
+          },
+          {
+            "title": "必需空间",
+            "errors": []
+          },
+          {
+            "title": "入口至客厅可达",
+            "errors": []
+          },
+          {
+            "title": "卧室通达",
+            "errors": []
+          },
+          {
+            "title": "门扇冲突",
+            "errors": []
+          },
+          {
+            "title": "锁定区域",
+            "errors": []
+          },
+          {
+            "title": "基本家具布置",
+            "errors": []
+          },
+          {
+            "title": "上下水距离",
+            "errors": []
+          },
+          {
+            "title": "不可改造区域",
+            "errors": []
+          }
+        ]
+      }
+    },
+    "B": {
+      "areaSummary": {
+        "basis": "gross",
+        "totalM2": 109.92,
+        "unallocatedM2": 0,
+        "issue": ""
+      },
+      "rooms": [
+        {
+          "id": "bed-1",
+          "name": "次卧 1",
+          "area": 10.05,
+          "areaPercent": 9.1,
+          "polygon": [
+            [
+              0,
+              0
+            ],
+            [
+              300,
+              0
+            ],
+            [
+              300,
+              335
+            ],
+            [
+              0,
+              335
+            ]
+          ],
+          "furniture": {
+            "symbol": "bed",
+            "rotation": 0
+          },
+          "score": 87
+        },
+        {
+          "id": "foyer-1",
+          "name": "玄关",
+          "area": 6.37,
+          "areaPercent": 5.8,
+          "polygon": [
+            [
+              300,
+              0
+            ],
+            [
+              490,
+              0
+            ],
+            [
+              490,
+              335
+            ],
+            [
+              300,
+              335
+            ]
+          ],
+          "furniture": {
+            "symbol": "foyer",
+            "rotation": 0
+          },
+          "score": 89
+        },
+        {
+          "id": "kitchen-1",
+          "name": "厨房",
+          "area": 7.54,
+          "areaPercent": 6.8,
+          "polygon": [
+            [
+              490,
+              0
+            ],
+            [
+              715,
+              0
+            ],
+            [
+              715,
+              335
+            ],
+            [
+              490,
+              335
+            ]
+          ],
+          "furniture": {
+            "symbol": "kitchen",
+            "rotation": 0
+          },
+          "score": 91
+        },
+        {
+          "id": "bath-1",
+          "name": "公卫",
+          "area": 9.01,
+          "areaPercent": 8.2,
+          "polygon": [
+            [
+              715,
+              0
+            ],
+            [
+              980,
+              0
+            ],
+            [
+              980,
+              340
+            ],
+            [
+              715,
+              340
+            ]
+          ],
+          "furniture": {
+            "symbol": "bath",
+            "rotation": 0
+          },
+          "score": 86
+        },
+        {
+          "id": "bed-2",
+          "name": "次卧 2",
+          "area": 12.24,
+          "areaPercent": 11.1,
+          "polygon": [
+            [
+              980,
+              0
+            ],
+            [
+              1340,
+              0
+            ],
+            [
+              1340,
+              340
+            ],
+            [
+              980,
+              340
+            ]
+          ],
+          "furniture": {
+            "symbol": "bed",
+            "rotation": 0
+          },
+          "score": 95
+        },
+        {
+          "id": "dining-1",
+          "name": "餐厅",
+          "area": 14.69,
+          "areaPercent": 13.4,
+          "polygon": [
+            [
+              0,
+              335
+            ],
+            [
+              330,
+              335
+            ],
+            [
+              330,
+              780
+            ],
+            [
+              0,
+              780
+            ]
+          ],
+          "furniture": {
+            "symbol": "dining",
+            "rotation": 0
+          },
+          "score": 93
+        },
+        {
+          "id": "living-1",
+          "name": "客厅",
+          "area": 17.13,
+          "areaPercent": 15.6,
+          "polygon": [
+            [
+              330,
+              335
+            ],
+            [
+              715,
+              335
+            ],
+            [
+              715,
+              780
+            ],
+            [
+              330,
+              780
+            ]
+          ],
+          "furniture": {
+            "symbol": "living",
+            "rotation": 0
+          },
+          "score": 95
+        },
+        {
+          "id": "hall-1",
+          "name": "过道",
+          "area": 8.75,
+          "areaPercent": 8,
+          "polygon": [
+            [
+              715,
+              340
+            ],
+            [
+              1340,
+              340
+            ],
+            [
+              1340,
+              480
+            ],
+            [
+              715,
+              480
+            ]
+          ],
+          "furniture": {
+            "symbol": "hall",
+            "rotation": 0
+          },
+          "score": 85
+        },
+        {
+          "id": "master-1",
+          "name": "主卧",
+          "area": 13.5,
+          "areaPercent": 12.3,
+          "polygon": [
+            [
+              715,
+              480
+            ],
+            [
+              1165,
+              480
+            ],
+            [
+              1165,
+              780
+            ],
+            [
+              715,
+              780
+            ]
+          ],
+          "furniture": {
+            "symbol": "master",
+            "rotation": 0
+          },
+          "score": 94
+        },
+        {
+          "id": "ensuite-1",
+          "name": "主卫",
+          "area": 5.25,
+          "areaPercent": 4.8,
+          "polygon": [
+            [
+              1165,
+              480
+            ],
+            [
+              1340,
+              480
+            ],
+            [
+              1340,
+              780
+            ],
+            [
+              1165,
+              780
+            ]
+          ],
+          "furniture": {
+            "symbol": "ensuite",
+            "rotation": 0
+          },
+          "score": 93
+        },
+        {
+          "id": "balcony-1",
+          "name": "阳台",
+          "area": 5.4,
+          "areaPercent": 4.9,
+          "polygon": [
+            [
+              280,
+              780
+            ],
+            [
+              680,
+              780
+            ],
+            [
+              680,
+              915
+            ],
+            [
+              280,
+              915
+            ]
+          ],
+          "furniture": {
+            "symbol": "balcony",
+            "rotation": 0
+          },
+          "score": 95
+        }
+      ],
+      "doors": [
+        {
+          "horizontal": false,
+          "at": 300,
+          "from": 193,
+          "to": 278,
+          "sign": -1,
+          "style": "door",
+          "rooms": [
+            "bed-1",
+            "foyer-1"
+          ]
+        },
+        {
+          "horizontal": true,
+          "at": 335,
+          "from": 532.75,
+          "to": 672.25,
+          "sign": -1,
+          "style": "slide",
+          "rooms": [
+            "kitchen-1",
+            "living-1"
+          ]
+        },
+        {
+          "horizontal": true,
+          "at": 340,
+          "from": 733,
+          "to": 818,
+          "sign": -1,
+          "style": "door",
+          "rooms": [
+            "bath-1",
+            "hall-1"
+          ]
+        },
+        {
+          "horizontal": true,
+          "at": 340,
+          "from": 998,
+          "to": 1083,
+          "sign": -1,
+          "style": "door",
+          "rooms": [
+            "bed-2",
+            "hall-1"
+          ]
+        },
+        {
+          "horizontal": true,
+          "at": 480,
+          "from": 733,
+          "to": 818,
+          "sign": 1,
+          "style": "door",
+          "rooms": [
+            "master-1",
+            "hall-1"
+          ]
+        },
+        {
+          "horizontal": false,
+          "at": 1165,
+          "from": 498,
+          "to": 583,
+          "sign": 1,
+          "style": "door",
+          "rooms": [
+            "ensuite-1",
+            "master-1"
+          ]
+        },
+        {
+          "horizontal": true,
+          "at": 780,
+          "from": 354.5,
+          "to": 655.5,
+          "sign": 1,
+          "style": "slide",
+          "rooms": [
+            "balcony-1",
+            "living-1"
+          ]
+        }
+      ],
+      "summary": {
+        "score": 89,
+        "dimensions": {
+          "light": 95,
+          "access": 83,
+          "privacy": 89,
+          "efficiency": 89,
+          "furniture": 94,
+          "ventilation": 88,
+          "pipes": 85
+        },
+        "checks": [
+          {
+            "title": "外框边界",
+            "errors": []
+          },
+          {
+            "title": "空间重叠",
+            "errors": []
+          },
+          {
+            "title": "必需空间",
+            "errors": []
+          },
+          {
+            "title": "入口至客厅可达",
+            "errors": []
+          },
+          {
+            "title": "卧室通达",
+            "errors": []
+          },
+          {
+            "title": "门扇冲突",
+            "errors": []
+          },
+          {
+            "title": "锁定区域",
+            "errors": []
+          },
+          {
+            "title": "基本家具布置",
+            "errors": []
+          },
+          {
+            "title": "上下水距离",
+            "errors": []
+          },
+          {
+            "title": "不可改造区域",
+            "errors": []
+          }
+        ]
+      }
+    },
+    "C": {
+      "areaSummary": {
+        "basis": "gross",
+        "totalM2": 109.92,
+        "unallocatedM2": 0,
+        "issue": ""
+      },
+      "rooms": [
+        {
+          "id": "bed-1",
+          "name": "次卧 1",
+          "area": 9.6,
+          "areaPercent": 8.7,
+          "polygon": [
+            [
+              0,
+              0
+            ],
+            [
+              300,
+              0
+            ],
+            [
+              300,
+              320
+            ],
+            [
+              0,
+              320
+            ]
+          ],
+          "furniture": {
+            "symbol": "bed",
+            "rotation": 0
+          },
+          "score": 87
+        },
+        {
+          "id": "foyer-1",
+          "name": "玄关",
+          "area": 6.08,
+          "areaPercent": 5.5,
+          "polygon": [
+            [
+              300,
+              0
+            ],
+            [
+              490,
+              0
+            ],
+            [
+              490,
+              320
+            ],
+            [
+              300,
+              320
+            ]
+          ],
+          "furniture": {
+            "symbol": "foyer",
+            "rotation": 0
+          },
+          "score": 86
+        },
+        {
+          "id": "bath-1",
+          "name": "公卫",
+          "area": 5.92,
+          "areaPercent": 5.4,
+          "polygon": [
+            [
+              490,
+              0
+            ],
+            [
+              675,
+              0
+            ],
+            [
+              675,
+              320
+            ],
+            [
+              490,
+              320
+            ]
+          ],
+          "furniture": {
+            "symbol": "bath",
+            "rotation": 0
+          },
+          "score": 90
+        },
+        {
+          "id": "kitchen-1",
+          "name": "厨房",
+          "area": 10.06,
+          "areaPercent": 9.1,
+          "polygon": [
+            [
+              675,
+              0
+            ],
+            [
+              971,
+              0
+            ],
+            [
+              971,
+              340
+            ],
+            [
+              675,
+              340
+            ]
+          ],
+          "furniture": {
+            "symbol": "kitchen",
+            "rotation": 0
+          },
+          "score": 90
+        },
+        {
+          "id": "bed-2",
+          "name": "次卧 2",
+          "area": 12.55,
+          "areaPercent": 11.4,
+          "polygon": [
+            [
+              971,
+              0
+            ],
+            [
+              1340,
+              0
+            ],
+            [
+              1340,
+              340
+            ],
+            [
+              971,
+              340
+            ]
+          ],
+          "furniture": {
+            "symbol": "bed",
+            "rotation": 0
+          },
+          "score": 90
+        },
+        {
+          "id": "living-1",
+          "name": "客厅",
+          "area": 16.79,
+          "areaPercent": 15.3,
+          "polygon": [
+            [
+              0,
+              320
+            ],
+            [
+              365,
+              320
+            ],
+            [
+              365,
+              780
+            ],
+            [
+              0,
+              780
+            ]
+          ],
+          "furniture": {
+            "symbol": "living",
+            "rotation": 0
+          },
+          "score": 93
+        },
+        {
+          "id": "dining-1",
+          "name": "餐厅",
+          "area": 14.26,
+          "areaPercent": 13,
+          "polygon": [
+            [
+              365,
+              320
+            ],
+            [
+              675,
+              320
+            ],
+            [
+              675,
+              780
+            ],
+            [
+              365,
+              780
+            ]
+          ],
+          "furniture": {
+            "symbol": "dining",
+            "rotation": 0
+          },
+          "score": 91
+        },
+        {
+          "id": "hall-1",
+          "name": "过道",
+          "area": 7.65,
+          "areaPercent": 7,
+          "polygon": [
+            [
+              675,
+              340
+            ],
+            [
+              1340,
+              340
+            ],
+            [
+              1340,
+              455
+            ],
+            [
+              675,
+              455
+            ]
+          ],
+          "furniture": {
+            "symbol": "hall",
+            "rotation": 0
+          },
+          "score": 78
+        },
+        {
+          "id": "ensuite-1",
+          "name": "主卫",
+          "area": 5.69,
+          "areaPercent": 5.2,
+          "polygon": [
+            [
+              675,
+              455
+            ],
+            [
+              850,
+              455
+            ],
+            [
+              850,
+              780
+            ],
+            [
+              675,
+              780
+            ]
+          ],
+          "furniture": {
+            "symbol": "ensuite",
+            "rotation": 0
+          },
+          "score": 92
+        },
+        {
+          "id": "master-1",
+          "name": "主卧",
+          "area": 15.93,
+          "areaPercent": 14.5,
+          "polygon": [
+            [
+              850,
+              455
+            ],
+            [
+              1340,
+              455
+            ],
+            [
+              1340,
+              780
+            ],
+            [
+              850,
+              780
+            ]
+          ],
+          "furniture": {
+            "symbol": "master",
+            "rotation": 0
+          },
+          "score": 96
+        },
+        {
+          "id": "balcony-1",
+          "name": "阳台",
+          "area": 5.4,
+          "areaPercent": 4.9,
+          "polygon": [
+            [
+              280,
+              780
+            ],
+            [
+              680,
+              780
+            ],
+            [
+              680,
+              915
+            ],
+            [
+              280,
+              915
+            ]
+          ],
+          "furniture": {
+            "symbol": "balcony",
+            "rotation": 0
+          },
+          "score": 90
+        }
+      ],
+      "doors": [
+        {
+          "horizontal": false,
+          "at": 300,
+          "from": 178,
+          "to": 263,
+          "sign": -1,
+          "style": "door",
+          "rooms": [
+            "bed-1",
+            "foyer-1"
+          ]
+        },
+        {
+          "horizontal": true,
+          "at": 320,
+          "from": 508,
+          "to": 593,
+          "sign": -1,
+          "style": "door",
+          "rooms": [
+            "bath-1",
+            "dining-1"
+          ]
+        },
+        {
+          "horizontal": true,
+          "at": 340,
+          "from": 731.24,
+          "to": 914.76,
+          "sign": -1,
+          "style": "slide",
+          "rooms": [
+            "kitchen-1",
+            "hall-1"
+          ]
+        },
+        {
+          "horizontal": true,
+          "at": 340,
+          "from": 989,
+          "to": 1074,
+          "sign": -1,
+          "style": "door",
+          "rooms": [
+            "bed-2",
+            "hall-1"
+          ]
+        },
+        {
+          "horizontal": false,
+          "at": 850,
+          "from": 473,
+          "to": 558,
+          "sign": -1,
+          "style": "door",
+          "rooms": [
+            "ensuite-1",
+            "master-1"
+          ]
+        },
+        {
+          "horizontal": true,
+          "at": 455,
+          "from": 868,
+          "to": 953,
+          "sign": 1,
+          "style": "door",
+          "rooms": [
+            "master-1",
+            "hall-1"
+          ]
+        },
+        {
+          "horizontal": true,
+          "at": 780,
+          "from": 288,
+          "to": 357,
+          "sign": 1,
+          "style": "slide",
+          "rooms": [
+            "balcony-1",
+            "living-1"
+          ]
+        }
+      ],
+      "summary": {
+        "score": 88,
+        "dimensions": {
+          "light": 95,
+          "access": 80,
+          "privacy": 79,
+          "efficiency": 92,
+          "furniture": 94,
+          "ventilation": 88,
+          "pipes": 92
+        },
+        "checks": [
+          {
+            "title": "外框边界",
+            "errors": []
+          },
+          {
+            "title": "空间重叠",
+            "errors": []
+          },
+          {
+            "title": "必需空间",
+            "errors": []
+          },
+          {
+            "title": "入口至客厅可达",
+            "errors": []
+          },
+          {
+            "title": "卧室通达",
+            "errors": []
+          },
+          {
+            "title": "门扇冲突",
+            "errors": []
+          },
+          {
+            "title": "锁定区域",
+            "errors": []
+          },
+          {
+            "title": "基本家具布置",
+            "errors": []
+          },
+          {
+            "title": "上下水距离",
+            "errors": []
+          },
+          {
+            "title": "不可改造区域",
+            "errors": []
+          }
+        ]
+      }
+    }
+  }
+}

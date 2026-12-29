@@ -1,0 +1,635 @@
+{
+  "version": 1,
+  "boundary": {
+    "w": 1320,
+    "h": 960,
+    "extension": {
+      "x": 0,
+      "w": 0,
+      "h": 0
+    },
+    "polygon": [
+      {
+        "x": 0,
+        "y": 810
+      },
+      {
+        "x": 380,
+        "y": 810
+      },
+      {
+        "x": 380,
+        "y": 960
+      },
+      {
+        "x": 790,
+        "y": 960
+      },
+      {
+        "x": 790,
+        "y": 810
+      },
+      {
+        "x": 1320,
+        "y": 810
+      },
+      {
+        "x": 1320,
+        "y": 0
+      },
+      {
+        "x": 0,
+        "y": 0
+      }
+    ]
+  },
+  "name": "住宅测绘示例",
+  "features": [
+    {
+      "x": 320,
+      "y": 0,
+      "w": 16,
+      "h": 330,
+      "type": "wall",
+      "sourceLayer": "A-WALL",
+      "id": "cad-1",
+      "movable": true
+    },
+    {
+      "x": 535,
+      "y": 0,
+      "w": 16,
+      "h": 330,
+      "type": "wall",
+      "sourceLayer": "A-WALL",
+      "id": "cad-2",
+      "movable": true
+    },
+    {
+      "x": 730,
+      "y": 0,
+      "w": 16,
+      "h": 355,
+      "type": "wall",
+      "sourceLayer": "A-WALL",
+      "id": "cad-3",
+      "movable": true
+    },
+    {
+      "x": 1020,
+      "y": 0,
+      "w": 16,
+      "h": 355,
+      "type": "wall",
+      "sourceLayer": "A-WALL",
+      "id": "cad-4",
+      "movable": true
+    },
+    {
+      "x": 0,
+      "y": 339,
+      "w": 100,
+      "h": 16,
+      "type": "wall",
+      "sourceLayer": "A-WALL",
+      "id": "cad-5",
+      "movable": true
+    },
+    {
+      "x": 235,
+      "y": 339,
+      "w": 100,
+      "h": 16,
+      "type": "wall",
+      "sourceLayer": "A-WALL",
+      "id": "cad-6",
+      "movable": true
+    },
+    {
+      "x": 540,
+      "y": 339,
+      "w": 92,
+      "h": 16,
+      "type": "wall",
+      "sourceLayer": "A-WALL",
+      "id": "cad-7",
+      "movable": true
+    },
+    {
+      "x": 735,
+      "y": 339,
+      "w": 115,
+      "h": 16,
+      "type": "wall",
+      "sourceLayer": "A-WALL",
+      "id": "cad-8",
+      "movable": true
+    },
+    {
+      "x": 940,
+      "y": 339,
+      "w": 145,
+      "h": 16,
+      "type": "wall",
+      "sourceLayer": "A-WALL",
+      "id": "cad-9",
+      "movable": true
+    },
+    {
+      "x": 1170,
+      "y": 339,
+      "w": 150,
+      "h": 16,
+      "type": "wall",
+      "sourceLayer": "A-WALL",
+      "id": "cad-10",
+      "movable": true
+    },
+    {
+      "x": 770,
+      "y": 470,
+      "w": 165,
+      "h": 18,
+      "type": "wall",
+      "sourceLayer": "A-WALL",
+      "id": "cad-11",
+      "movable": true
+    },
+    {
+      "x": 1025,
+      "y": 470,
+      "w": 295,
+      "h": 18,
+      "type": "wall",
+      "sourceLayer": "A-WALL",
+      "id": "cad-12",
+      "movable": true
+    },
+    {
+      "x": 770,
+      "y": 488,
+      "w": 18,
+      "h": 322,
+      "type": "wall",
+      "sourceLayer": "A-WALL",
+      "id": "cad-13",
+      "movable": true
+    },
+    {
+      "x": 935,
+      "y": 635,
+      "w": 16,
+      "h": 175,
+      "type": "wall",
+      "sourceLayer": "A-WALL",
+      "id": "cad-14",
+      "movable": true
+    },
+    {
+      "x": 0,
+      "y": 790,
+      "w": 85,
+      "h": 20,
+      "type": "wall",
+      "sourceLayer": "A-WALL",
+      "id": "cad-15",
+      "movable": true
+    },
+    {
+      "x": 230,
+      "y": 790,
+      "w": 150,
+      "h": 20,
+      "type": "wall",
+      "sourceLayer": "A-WALL",
+      "id": "cad-16",
+      "movable": true
+    },
+    {
+      "x": 790,
+      "y": 790,
+      "w": 140,
+      "h": 20,
+      "type": "wall",
+      "sourceLayer": "A-WALL",
+      "id": "cad-17",
+      "movable": true
+    },
+    {
+      "x": 1200,
+      "y": 790,
+      "w": 120,
+      "h": 20,
+      "type": "wall",
+      "sourceLayer": "A-WALL",
+      "id": "cad-18",
+      "movable": true
+    },
+    {
+      "x": 935,
+      "y": 542,
+      "w": 16,
+      "h": 12,
+      "type": "wall",
+      "sourceLayer": "A-WALL",
+      "id": "cad-23",
+      "movable": true
+    },
+    {
+      "x": 935,
+      "y": 488,
+      "w": 16,
+      "h": 60,
+      "type": "wall",
+      "sourceLayer": "A-WALL",
+      "id": "cad-24",
+      "movable": true
+    },
+    {
+      "x": 935,
+      "y": 482,
+      "w": 16,
+      "h": 12,
+      "type": "wall",
+      "sourceLayer": "A-WALL",
+      "id": "cad-25",
+      "movable": true
+    },
+    {
+      "x": 0,
+      "y": 10,
+      "w": 320,
+      "h": 20,
+      "type": "wall",
+      "sourceLayer": "S-WALL",
+      "id": "cad-26",
+      "movable": false
+    },
+    {
+      "x": 310,
+      "y": 330,
+      "w": 40,
+      "h": 40,
+      "type": "column",
+      "sourceLayer": "S-COL",
+      "id": "cad-19"
+    },
+    {
+      "x": 758,
+      "y": 457,
+      "w": 40,
+      "h": 40,
+      "type": "column",
+      "sourceLayer": "S-COL",
+      "id": "cad-20"
+    },
+    {
+      "x": 1007,
+      "y": 327,
+      "w": 42,
+      "h": 42,
+      "type": "column",
+      "sourceLayer": "S-COL",
+      "id": "cad-21",
+      "circle": true
+    },
+    {
+      "x": 680,
+      "y": 273,
+      "w": 48,
+      "h": 52,
+      "type": "shaft",
+      "sourceLayer": "A-SHAFT",
+      "id": "cad-22"
+    },
+    {
+      "x": 375,
+      "y": 0,
+      "w": 105,
+      "h": 0,
+      "type": "main",
+      "sourceLayer": "A-MAIN-DOOR",
+      "id": "cad-27"
+    },
+    {
+      "x": 51,
+      "y": 0,
+      "w": 199,
+      "h": 0,
+      "type": "window",
+      "sourceLayer": "A-WINDOW",
+      "id": "cad-28"
+    },
+    {
+      "x": 584,
+      "y": 0,
+      "w": 86,
+      "h": 0,
+      "type": "window",
+      "sourceLayer": "A-WINDOW",
+      "id": "cad-29"
+    },
+    {
+      "x": 800,
+      "y": 0,
+      "w": 150,
+      "h": 0,
+      "type": "window",
+      "sourceLayer": "A-WINDOW",
+      "id": "cad-30"
+    },
+    {
+      "x": 1080,
+      "y": 0,
+      "w": 185,
+      "h": 0,
+      "type": "window",
+      "sourceLayer": "A-WINDOW",
+      "id": "cad-31"
+    },
+    {
+      "x": 0,
+      "y": 465,
+      "w": 0,
+      "h": 245,
+      "type": "window",
+      "sourceLayer": "A-WINDOW",
+      "id": "cad-32"
+    },
+    {
+      "x": 83,
+      "y": 810,
+      "w": 150,
+      "h": 0,
+      "type": "window",
+      "sourceLayer": "A-WINDOW",
+      "id": "cad-33"
+    },
+    {
+      "x": 405,
+      "y": 960,
+      "w": 360,
+      "h": 0,
+      "type": "window",
+      "sourceLayer": "A-WINDOW",
+      "id": "cad-34"
+    },
+    {
+      "x": 990,
+      "y": 810,
+      "w": 210,
+      "h": 0,
+      "type": "window",
+      "sourceLayer": "A-WINDOW",
+      "id": "cad-35"
+    },
+    {
+      "x": 1320,
+      "y": 560,
+      "w": 0,
+      "h": 130,
+      "type": "window",
+      "sourceLayer": "A-WINDOW",
+      "id": "cad-36"
+    },
+    {
+      "x": 632,
+      "y": 347,
+      "w": 96,
+      "h": 0,
+      "type": "door",
+      "sourceLayer": "A-DOOR",
+      "id": "cad-37"
+    },
+    {
+      "x": 850,
+      "y": 347,
+      "w": 90,
+      "h": 0,
+      "type": "door",
+      "sourceLayer": "A-DOOR",
+      "id": "cad-38"
+    },
+    {
+      "x": 1085,
+      "y": 347,
+      "w": 85,
+      "h": 0,
+      "type": "door",
+      "sourceLayer": "A-DOOR",
+      "id": "cad-39"
+    },
+    {
+      "x": 935,
+      "y": 480,
+      "w": 90,
+      "h": 0,
+      "type": "door",
+      "sourceLayer": "A-DOOR",
+      "id": "cad-40"
+    },
+    {
+      "x": 943,
+      "y": 548,
+      "w": 0,
+      "h": 87,
+      "type": "door",
+      "sourceLayer": "A-DOOR",
+      "id": "cad-41"
+    }
+  ],
+  "requirements": {
+    "master": {
+      "count": 1,
+      "min": 13,
+      "target": 16,
+      "max": 23,
+      "privacy": 3,
+      "exterior": true,
+      "daylight": true,
+      "plumbing": false,
+      "passage": false
+    },
+    "bed": {
+      "count": 2,
+      "min": 9,
+      "target": 11,
+      "max": 16,
+      "privacy": 3,
+      "exterior": true,
+      "daylight": true,
+      "plumbing": false,
+      "passage": false
+    },
+    "living": {
+      "count": 1,
+      "min": 16,
+      "target": 20,
+      "max": 32,
+      "privacy": 1,
+      "exterior": true,
+      "daylight": true,
+      "plumbing": false,
+      "passage": true
+    },
+    "dining": {
+      "count": 1,
+      "min": 8,
+      "target": 12,
+      "max": 18,
+      "privacy": 1,
+      "exterior": false,
+      "daylight": true,
+      "plumbing": false,
+      "passage": true
+    },
+    "kitchen": {
+      "count": 1,
+      "min": 5,
+      "target": 9,
+      "max": 13,
+      "privacy": 2,
+      "exterior": true,
+      "daylight": true,
+      "plumbing": true,
+      "passage": false
+    },
+    "ensuite": {
+      "count": 1,
+      "min": 3,
+      "target": 5,
+      "max": 8,
+      "privacy": 3,
+      "exterior": false,
+      "daylight": false,
+      "plumbing": true,
+      "passage": false
+    },
+    "bath": {
+      "count": 1,
+      "min": 3,
+      "target": 5,
+      "max": 8,
+      "privacy": 2,
+      "exterior": false,
+      "daylight": false,
+      "plumbing": true,
+      "passage": false
+    },
+    "foyer": {
+      "count": 1,
+      "min": 2,
+      "target": 5,
+      "max": 8,
+      "privacy": 1,
+      "exterior": false,
+      "daylight": false,
+      "plumbing": false,
+      "passage": true
+    },
+    "balcony": {
+      "count": 1,
+      "min": 3,
+      "target": 6,
+      "max": 10,
+      "privacy": 1,
+      "exterior": true,
+      "daylight": true,
+      "plumbing": false,
+      "passage": false
+    },
+    "laundry": {
+      "count": 0,
+      "min": 2,
+      "target": 4,
+      "max": 7,
+      "privacy": 2,
+      "exterior": false,
+      "daylight": false,
+      "plumbing": true,
+      "passage": false
+    },
+    "store": {
+      "count": 0,
+      "min": 1,
+      "target": 3,
+      "max": 6,
+      "privacy": 2,
+      "exterior": false,
+      "daylight": false,
+      "plumbing": false,
+      "passage": false
+    },
+    "study": {
+      "count": 0,
+      "min": 5,
+      "target": 8,
+      "max": 14,
+      "privacy": 2,
+      "exterior": true,
+      "daylight": true,
+      "plumbing": false,
+      "passage": false
+    }
+  },
+  "weights": {
+    "light": 20,
+    "access": 20,
+    "privacy": 20,
+    "efficiency": 15,
+    "furniture": 15,
+    "pipes": 10
+  },
+  "seed": 0,
+  "active": "A",
+  "constraints": [],
+  "variants": [
+    {
+      "id": "A",
+      "rooms": [],
+      "screen": false,
+      "revision": 0
+    },
+    {
+      "id": "B",
+      "rooms": [],
+      "screen": true,
+      "revision": 0
+    },
+    {
+      "id": "C",
+      "rooms": [],
+      "screen": false,
+      "revision": 0
+    }
+  ],
+  "cad": {
+    "fileName": "住宅测绘示例.dxf",
+    "format": "DXF",
+    "unit": "mm",
+    "method": "闭合轮廓",
+    "pathCount": 42
+  },
+  "unit": "cm",
+  "orientation": "N",
+  "drawings": {
+    "A": {
+      "areaSummary": null,
+      "rooms": [],
+      "doors": [],
+      "summary": null
+    },
+    "B": {
+      "areaSummary": null,
+      "rooms": [],
+      "doors": [],
+      "summary": null
+    },
+    "C": {
+      "areaSummary": null,
+      "rooms": [],
+      "doors": [],
+      "summary": null
+    }
+  }
+}

@@ -1,0 +1,272 @@
+.area-summary {
+  display: block;
+  width: 100%;
+  text-align: left;
+  font-size: 12px;
+  margin-top: 14px;
+  color: #516079;
+  padding: 5px 0 0;
+  border-top: 1px solid #edf1f7;
+}
+.area-summary:hover {
+  color: var(--primary);
+}
+.area-summary span {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  margin: 6px 0 8px;
+}
+.area-summary small {
+  margin-left: auto;
+  font-size: 11px;
+  color: var(--primary);
+}
+.area-bar {
+  background: #e8edf4;
+  border-radius: 4px;
+  overflow: hidden;
+  display: flex;
+  gap: 0;
+  height: 9px;
+}
+.area-bar i {
+  height: 100%;
+  transition: opacity 0.15s;
+  box-shadow: inset -1px 0 0 #fff9;
+}
+.area-tools,
+.compare-tabs,
+.area-switch,
+.area-head,
+.area-table td > div,
+.area-table th > span,
+.area-issue {
+  display: flex;
+  align-items: center;
+}
+.area-tools {
+  gap: 17px;
+}
+.compare-tabs {
+  gap: 20px;
+  border-bottom: 1px solid var(--line);
+  margin-bottom: 14px;
+}
+.compare-tabs button {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: #6b7a90;
+  padding: 0 3px 12px;
+  font-weight: 550;
+  font-size: 14px;
+  border-bottom: 2px solid transparent;
+}
+.compare-tabs button[aria-selected='true'] {
+  color: var(--primary);
+  border-color: var(--primary);
+}
+.area-head {
+  gap: 14px;
+  margin-bottom: 13px;
+  color: #516078;
+  font-size: 13px;
+  flex-wrap: wrap;
+}
+.area-head b {
+  color: #1f324b;
+  font-size: 16px;
+  margin-left: 4px;
+}
+.area-switch {
+  margin-left: auto;
+  gap: 2px;
+  background: #edf2f8;
+  padding: 3px;
+  border-radius: 7px;
+  font-size: 12px;
+}
+.area-switch button {
+  padding: 4px 11px;
+  border-radius: 5px;
+  color: #6a778b;
+}
+.area-switch button[aria-pressed='true'] {
+  color: var(--primary);
+  background: white;
+  box-shadow: 0 1px 4px #26395212;
+}
+.areas-scroll {
+  max-height: 53vh;
+  overflow: auto;
+  border: 1px solid #e0e7ef;
+  border-radius: 9px;
+  scrollbar-width: thin;
+}
+.area-table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  text-align: left;
+  table-layout: fixed;
+  min-width: 795px;
+  font-size: 13px;
+}
+.area-table td,
+.area-table th {
+  padding: 10px 14px;
+  color: #3a4c65;
+  border-bottom: 1px solid #e7ecf2;
+  line-height: 1.35;
+}
+.area-table th:first-child {
+  width: 17%;
+  position: sticky;
+  left: 0;
+  background: white;
+  z-index: 1;
+  overflow-wrap: anywhere;
+}
+.area-table th > span {
+  gap: 7px;
+}
+.area-table th > span > i {
+  display: inline-block;
+  height: 9px;
+  width: 9px;
+  border-radius: 3px;
+  flex: none;
+}
+.area-table thead th,
+.area-table tfoot td,
+.area-table tfoot th,
+.area-table thead th:first-child,
+.area-table tfoot th:first-child {
+  position: sticky;
+  background: #f8fafd;
+  color: #293b55;
+  z-index: 2;
+}
+.area-table thead th:first-child,
+.area-table tfoot th:first-child {
+  z-index: 3;
+}
+.area-table thead th {
+  top: 0;
+  height: 70px;
+}
+.area-table thead th.area-active {
+  background: #eff5ff;
+}
+.area-active {
+  background: #f7faff;
+}
+.area-table td + td,
+.area-table th + th,
+.area-table th + td {
+  border-left: 1px solid #e7ecf2;
+}
+.area-table tfoot td,
+.area-table tfoot th {
+  bottom: 0;
+  font-weight: 600;
+  border-bottom: none;
+  box-shadow: inset 0 1px #e7ecf2;
+}
+.area-table td > div {
+  gap: 12px;
+  justify-content: space-between;
+}
+.area-table td span {
+  min-width: 58px;
+}
+.area-table small {
+  font-size: 11px;
+  font-weight: 400;
+  color: #8391a5;
+}
+.area-table thead small,
+.area-table .area-bar {
+  margin-top: 9px;
+}
+.area-table .area-bar {
+  height: 11px;
+}
+.area-table .area-issue {
+  color: #c95b28;
+  gap: 5px;
+}
+.area-table em {
+  font-style: normal;
+  font-size: 10px;
+  color: var(--primary);
+  background: #dfeaff;
+  border-radius: 4px;
+  padding: 2px 5px;
+  margin-left: auto;
+}
+.area-track {
+  flex: 1;
+  border-radius: 4px;
+  height: 5px;
+  background: #e8edf4;
+  overflow: hidden;
+}
+.area-track i {
+  display: block;
+  height: 100%;
+  border-radius: 4px;
+}
+.area-table td b {
+  min-width: 44px;
+  text-align: right;
+  color: #243955;
+}
+.area-table tbody th {
+  font-weight: 500;
+}
+.area-table tbody tr:hover td,
+.area-table tbody tr:hover th {
+  background: #edf4ff;
+}
+.area-percentage {
+  display: inline-flex;
+  margin-top: 10px;
+  align-items: center;
+  gap: 5px;
+  font-size: 12px;
+  color: var(--primary);
+}
+@media (max-height: 800px) {
+  .area-table td,
+  .area-table th {
+    padding: 7px 13px;
+  }
+  .area-table thead th {
+    height: 58px;
+  }
+  .area-summary {
+    margin-top: 10px;
+  }
+  .areas-scroll {
+    max-height: 49vh;
+  }
+}
+@media (max-width: 600px) {
+  .area-tools {
+    gap: 12px;
+  }
+  .area-tools .compare-btn {
+    font-size: 12px;
+  }
+  .area-switch {
+    margin: 0;
+  }
+  .area-table th:first-child {
+    width: 13%;
+  }
+  .area-head {
+    gap: 8px;
+  }
+}

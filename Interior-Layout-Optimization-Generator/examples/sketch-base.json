@@ -1,0 +1,323 @@
+{
+  "version": 1,
+  "active": "A",
+  "name": "住宅手绘示例",
+  "seed": 0,
+  "constraints": [],
+  "requirements": {
+    "master": {
+      "count": 1,
+      "min": 13,
+      "target": 16,
+      "max": 23,
+      "privacy": 3,
+      "exterior": true,
+      "daylight": true,
+      "plumbing": false,
+      "passage": false
+    },
+    "bed": {
+      "count": 2,
+      "min": 9,
+      "target": 11,
+      "max": 16,
+      "privacy": 3,
+      "exterior": true,
+      "daylight": true,
+      "plumbing": false,
+      "passage": false
+    },
+    "living": {
+      "count": 1,
+      "min": 16,
+      "target": 20,
+      "max": 32,
+      "privacy": 1,
+      "exterior": true,
+      "daylight": true,
+      "plumbing": false,
+      "passage": true
+    },
+    "dining": {
+      "count": 1,
+      "min": 8,
+      "target": 12,
+      "max": 18,
+      "privacy": 1,
+      "exterior": false,
+      "daylight": true,
+      "plumbing": false,
+      "passage": true
+    },
+    "kitchen": {
+      "count": 1,
+      "min": 5,
+      "target": 9,
+      "max": 13,
+      "privacy": 2,
+      "exterior": true,
+      "daylight": true,
+      "plumbing": true,
+      "passage": false
+    },
+    "ensuite": {
+      "count": 1,
+      "min": 3,
+      "target": 5,
+      "max": 8,
+      "privacy": 3,
+      "exterior": false,
+      "daylight": false,
+      "plumbing": true,
+      "passage": false
+    },
+    "bath": {
+      "count": 1,
+      "min": 3,
+      "target": 5,
+      "max": 8,
+      "privacy": 2,
+      "exterior": false,
+      "daylight": false,
+      "plumbing": true,
+      "passage": false
+    },
+    "foyer": {
+      "count": 1,
+      "min": 2,
+      "target": 5,
+      "max": 8,
+      "privacy": 1,
+      "exterior": false,
+      "daylight": false,
+      "plumbing": false,
+      "passage": true
+    },
+    "balcony": {
+      "count": 1,
+      "min": 3,
+      "target": 6,
+      "max": 10,
+      "privacy": 1,
+      "exterior": true,
+      "daylight": true,
+      "plumbing": false,
+      "passage": false
+    },
+    "laundry": {
+      "count": 0,
+      "min": 2,
+      "target": 4,
+      "max": 7,
+      "privacy": 2,
+      "exterior": false,
+      "daylight": false,
+      "plumbing": true,
+      "passage": false
+    },
+    "store": {
+      "count": 0,
+      "min": 1,
+      "target": 3,
+      "max": 6,
+      "privacy": 2,
+      "exterior": false,
+      "daylight": false,
+      "plumbing": false,
+      "passage": false
+    },
+    "study": {
+      "count": 0,
+      "min": 5,
+      "target": 8,
+      "max": 14,
+      "privacy": 2,
+      "exterior": true,
+      "daylight": true,
+      "plumbing": false,
+      "passage": false
+    }
+  },
+  "weights": {
+    "light": 20,
+    "access": 20,
+    "privacy": 20,
+    "efficiency": 15,
+    "furniture": 15,
+    "pipes": 10
+  },
+  "boundary": {
+    "w": 1200,
+    "h": 900,
+    "extension": {
+      "x": 0,
+      "w": 0,
+      "h": 0
+    },
+    "polygon": [
+      {
+        "x": 0,
+        "y": 0
+      },
+      {
+        "x": 1200,
+        "y": 0
+      },
+      {
+        "x": 1200,
+        "y": 900
+      },
+      {
+        "x": 0,
+        "y": 900
+      }
+    ]
+  },
+  "features": [
+    {
+      "x": 491,
+      "y": 0,
+      "w": 12,
+      "h": 443,
+      "id": "ink-1",
+      "type": "wall",
+      "movable": true,
+      "sourceLayer": "手绘参考墙"
+    },
+    {
+      "x": 875,
+      "y": 612,
+      "w": 12,
+      "h": 288,
+      "id": "ink-2",
+      "type": "wall",
+      "movable": true,
+      "sourceLayer": "手绘参考墙"
+    },
+    {
+      "x": 871,
+      "y": 421,
+      "w": 329,
+      "h": 12,
+      "id": "ink-3",
+      "type": "wall",
+      "movable": true,
+      "sourceLayer": "手绘参考墙"
+    },
+    {
+      "x": 823,
+      "y": 0,
+      "w": 12,
+      "h": 299,
+      "id": "ink-4",
+      "type": "wall",
+      "movable": true,
+      "sourceLayer": "手绘参考墙"
+    },
+    {
+      "x": 644,
+      "y": 423,
+      "w": 12,
+      "h": 226,
+      "id": "ink-5",
+      "type": "wall",
+      "movable": true,
+      "sourceLayer": "手绘参考墙"
+    },
+    {
+      "x": 342,
+      "y": 422,
+      "w": 434,
+      "h": 12,
+      "id": "ink-6",
+      "type": "wall",
+      "movable": true,
+      "sourceLayer": "手绘参考墙"
+    },
+    {
+      "x": 0,
+      "y": 422,
+      "w": 251,
+      "h": 12,
+      "id": "ink-7",
+      "type": "wall",
+      "movable": true,
+      "sourceLayer": "手绘参考墙"
+    },
+    {
+      "x": 643,
+      "y": 611,
+      "w": 381,
+      "h": 12,
+      "id": "ink-8",
+      "type": "wall",
+      "movable": true,
+      "sourceLayer": "手绘参考墙"
+    },
+    {
+      "x": 644,
+      "y": 764,
+      "w": 12,
+      "h": 136,
+      "id": "ink-9",
+      "type": "wall",
+      "movable": true,
+      "sourceLayer": "手绘参考墙"
+    }
+  ],
+  "cad": {
+    "fileName": "住宅手绘示例.png",
+    "format": "Sketch",
+    "unit": "mm",
+    "method": "手绘轮廓 · 已校准",
+    "pathCount": 10,
+    "calibration": {
+      "widthCm": 1200,
+      "depthCm": 900,
+      "corner": 0,
+      "angle": 90
+    }
+  },
+  "variants": [
+    {
+      "id": "A",
+      "rooms": [],
+      "screen": false,
+      "revision": 0
+    },
+    {
+      "id": "B",
+      "rooms": [],
+      "screen": true,
+      "revision": 0
+    },
+    {
+      "id": "C",
+      "rooms": [],
+      "screen": false,
+      "revision": 0
+    }
+  ],
+  "unit": "cm",
+  "orientation": "N",
+  "drawings": {
+    "A": {
+      "areaSummary": null,
+      "rooms": [],
+      "doors": [],
+      "summary": null
+    },
+    "B": {
+      "areaSummary": null,
+      "rooms": [],
+      "doors": [],
+      "summary": null
+    },
+    "C": {
+      "areaSummary": null,
+      "rooms": [],
+      "doors": [],
+      "summary": null
+    }
+  }
+}
